@@ -1,6 +1,8 @@
 import pandas as pd
 import statsmodels.api as sm
 
+import utils.transport
+import utils.session
 # Step 1: Load your dataset
 # Replace 'your_data.csv' with the actual name and path of your dataset
 data = pd.read_csv('your_data.csv')
